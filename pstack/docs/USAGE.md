@@ -33,6 +33,7 @@ skill 是行为指令，不是独立功能。空调用只会得到泛泛回答�
 | `new-skill-mgh` | 新 skill 要做什么、触发方式、要求；是否已有名字 | `/new-skill-mgh 创建一个“改完代码后同步文档”的个人 skill，触发词是“同步文档”。` |
 | `sync-docs-mgh` | 改动了什么、影响范围；默认从当前改动推断 | `/sync-docs-mgh 同步文档：刚改了串口重连，更新受影响的文档。` |
 | `commit-mgh` | 这次改动的范围；是否按主题拆分；默认从 git status/diff 推断 | `/commit-mgh 提交git吧，只提交这次改动，按主题拆分。` |
+| `handoff-mgh` | 不需要参数；默认读取当前会话、todo、git 状态和未提交改动 | `/handoff-mgh` |
 
 ## 工作流 skill
 
