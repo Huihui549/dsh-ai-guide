@@ -1,6 +1,6 @@
 ---
 name: new-skill-mgh
-description: "Create a new personal DSH skill from naming to deployment: propose names, write SKILL.md, register a junction in ~/.dsh/skills, update the skill lists, and validate. Use for /new-skill-mgh or requests to create a new personal skill."
+description: "Create a new personal DSH skill from naming to deployment: propose names, write SKILL.md, register a junction in ~/.dsh/skills, update the skill lists, and validate. Use for /new-skill-mgh."
 disable-model-invocation: true
 ---
 
@@ -31,15 +31,15 @@ Default source: the pstack `skills` directory that this skill's junction points 
 
 Follow [authoring-a-skill](../poteto-mode/playbooks/authoring-a-skill.md), except skip its commit step.
 
-- Frontmatter `name` must match the directory. Write one YAML scalar `description` that names `/<name>` and the short trigger phrases.
+- Frontmatter `name` must match the directory. Write one YAML scalar `description` that names `/<name>` and its short manual invocation. The slash command is the only entry; the description is not an automatic trigger.
 - Use `disable-model-invocation: true` by default. Make it model-invocable only when the user asks for that.
-- Keep the body to the steps the agent needs. State what the user may omit and what the skill infers. Use Markdown links for file references.
+- Keep the body to the steps the agent needs. State what the user may omit and what the skill infers. Use Markdown links for file references. When the new skill needs another skill internally, link its `SKILL.md` and say when to read it. The user still invokes only the new skill.
 
 ## 4. Deploy it
 
 Create the junction `~/.dsh/skills/<name>` pointing to the source directory. Use a junction, not a copy. If the path exists, stop and ask; never overwrite a different target. If the source directory already exists, stop and ask.
 
-Update every list that enumerates personal skills: `README.md`, `docs/USAGE.md`, and `mgh-help/SKILL.md`. Add the trigger and one short usage example. Keep the other entries unchanged.
+Update every list that enumerates personal skills: `README.md`, `docs/USAGE.md`, and `mgh-help/SKILL.md`. Add the manual invocation and one short usage example. Keep the other entries unchanged.
 
 ## 5. Validate and reply
 
