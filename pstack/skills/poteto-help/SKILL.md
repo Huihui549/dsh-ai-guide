@@ -56,6 +56,7 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Fix a bug test-first when a cheap local test exists | [`/tdd`](../tdd/SKILL.md) |
 | Strip comments before review, using a reviewer that didn't write them | [`/no-comments`](../no-comments/SKILL.md) |
 | Clean AI tells out of prose | [`/unslop`](../unslop/SKILL.md) |
+| Check a factual claim against a file, count, or runtime behavior | [`/fact-check-mgh`](../fact-check-mgh/SKILL.md) |
 | Write docs, an RFC, a README, or a commit message to a standard | [`/technical-writing`](../technical-writing/SKILL.md) |
 | Hear the last reply again in plain words | [`/bro`](../bro/SKILL.md) |
 | Give agents a scripted way to drive the app and prove behavior | [`/create-verification-skill`](../create-verification-skill/SKILL.md) |
@@ -68,7 +69,7 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Audit agent-facing prose, replace enforceable rules with code and checks, and prune the rest | [`/no-prose`](../no-prose/SKILL.md) |
 | Find their way around pstack | `/poteto-help` |
 
-If a skill directory next to this one is missing from the table, read its frontmatter and route by its description.
+If a skill directory next to this one is missing from the table, read its frontmatter and route by its description. For mgh's personal mode and help, use `/mgh-help`.
 
 Close calls:
 
@@ -100,7 +101,7 @@ pstack has no planning skill. For work that spans phases, use the [Multi-phase p
 |---|---|
 | The mode stopped applying after a few turns | DSH applies `/poteto-mode` to one message. Start each new task with it. |
 | A question got treated as the next step of the last task | Say "new task", or say the turn doesn't need the mode. |
-| A skill didn't load on its own | All pstack skills are slash-only. Type `/name`, or have the parent read the SKILL.md. |
+| A skill didn't load on its own | Workflow skills are slash-only; `fact-check-mgh` can be model-invoked. Type `/name`, or have the parent read the SKILL.md. |
 | Parallel agents overwrote each other | Give each agent its own worktree. |
 | An overnight run moved but finished nothing | Give a finish condition that can pass or fail. Use DSH goal/schedule at a fixed interval, not a duration. |
 | The reply claims success from a green build | Ask for the real command, flow, stored value, or profile. |

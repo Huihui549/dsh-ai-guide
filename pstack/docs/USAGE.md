@@ -6,7 +6,9 @@ skill 是行为指令，不是独立功能。空调用只会得到泛泛回答�
 
 ## 调用方式
 
-- 所有 pstack skill 都设置了 `disable-model-invocation: true`，需要手动用 `/skill` 调用。
+- 工作流 skill 都设置了 `disable-model-invocation: true`，需要手动用 `/skill` 调用。
+- `fact-check-mgh` 可以被模型调用，也可以手动 `/fact-check-mgh`。
+- 新个人 skill 用 `<name>-mgh` 命名；个人核心入口是 `mgh-mode` 和 `mgh-help`。
 - 每个 skill 的具体输入要求见下表。
 
 ## 通用上下文模板
@@ -20,6 +22,14 @@ skill 是行为指令，不是独立功能。空调用只会得到泛泛回答�
 完成标准：什么算完成
 输出：只要结论 / 表格 / 少量证据
 ```
+
+## 个人 skill
+
+| skill | 调用前先给什么信息 | 示例 |
+|---|---|---|
+| `mgh-mode` | 任务目标、范围、完成标准、环境、约束、是否提交 | `/mgh-mode 修串口偶发丢包。先复现再修，板子上验证，30 分钟无丢包算完成，不改波特率。` |
+| `mgh-help` | 你正在做什么、卡在哪、想选 skill 还是优化 prompt | `/mgh-help 我要审一个 Qt 改动，该用 interrogate 还是 blast-radius，给我提示词。` |
+| `fact-check-mgh` | 要核对的声明/文件/数字/行为；来源 | `/fact-check-mgh 核对 README 里的 skill 数量和路径。` |
 
 ## 工作流 skill
 
