@@ -19,6 +19,7 @@ The skills are normally linked into a DSH skill root, such as `~/.dsh/skills`, s
 - `/mgh-help` helps pick a skill or word a prompt for mgh.
 - `/fact-check-mgh` checks a factual claim against the real artifact.
 - `/sync-docs-mgh` (short form `同步文档`) checks the current changes and updates the docs they affect. Example: `/sync-docs-mgh` after renaming a flag updates every doc that names the old flag.
+- `/commit-mgh` (short form `提交git吧`) commits the current changes in theme-focused commits. Example: `/commit-mgh` after a feature and its docs update.
 - `/poteto-mode` and `/poteto-help` remain the base pstack entry and help.
 - `/automate-me` can build or refresh `mgh-mode` from the current DSH conversation.
 - `/new-skill-mgh` guides naming, creates a personal skill, registers it in `~/.dsh/skills`, and updates the docs.
@@ -36,7 +37,7 @@ All workflow skills use `disable-model-invocation: true`; `fact-check-mgh` can b
 - The standalone xAI voice skills and the other Cursor plugins were removed.
 - Formal verification, `statechart`, `typescript-best-practices`, `setup-pstack`, `make-bot-ui`, and `maintain-verification-skill` were removed.
 - The Windows logging helper is `skills/show-me-your-work/scripts/log.ps1`.
-- The personal skills `mgh-mode`, `mgh-help`, `fact-check-mgh`, `new-skill-mgh`, and `sync-docs-mgh` were added. New personal task skills use the `-mgh` suffix.
+- The personal skills `mgh-mode`, `mgh-help`, `fact-check-mgh`, `new-skill-mgh`, `sync-docs-mgh`, and `commit-mgh` were added. New personal task skills use the `-mgh` suffix.
 - The legacy Cursor guide under `docs/guide/` was removed. The current docs are this README, [`docs/USAGE.md`](docs/USAGE.md), and the DSH runtime rules.
 
 ## Layout

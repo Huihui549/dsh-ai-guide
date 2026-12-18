@@ -59,6 +59,7 @@ The default answer is `/mgh-mode`, which runs most of the others when its steps 
 | Clean AI tells out of prose | [`/unslop`](../unslop/SKILL.md) |
 | Write docs, an RFC, a README, or a commit message to a standard | [`/technical-writing`](../technical-writing/SKILL.md) |
 | Keep docs in sync with the current code or skill changes | [`/sync-docs-mgh`](../sync-docs-mgh/SKILL.md) |
+| Commit the current changes in theme-focused commits | [`/commit-mgh`](../commit-mgh/SKILL.md) |
 | Hear the last reply again in plain words | [`/bro`](../bro/SKILL.md) |
 | Give agents a scripted way to drive the app and prove behavior | [`/create-verification-skill`](../create-verification-skill/SKILL.md) |
 | Vet a performance number before reporting or acting on it | [`/benchmark-checklist`](../benchmark-checklist/SKILL.md) |
