@@ -31,6 +31,7 @@ skill 是行为指令，不是独立功能。空调用只会得到泛泛回答�
 | `mgh-help` | 你正在做什么、卡在哪、想选 skill 还是优化 prompt | `/mgh-help 我要审一个 Qt 改动，该用 interrogate 还是 blast-radius，给我提示词。` |
 | `fact-check-mgh` | 要核对的声明/文件/数字/行为；来源 | `/fact-check-mgh 核对 README 里的 skill 数量和路径。` |
 | `new-skill-mgh` | 新 skill 要做什么、触发方式、要求；是否已有名字 | `/new-skill-mgh 创建一个“改完代码后同步文档”的个人 skill，触发词是“同步文档”。` |
+| `sync-docs-mgh` | 改动了什么、影响范围；默认从当前改动推断 | `/sync-docs-mgh 同步文档：刚改了串口重连，更新受影响的文档。` |
 
 ## 工作流 skill
 
