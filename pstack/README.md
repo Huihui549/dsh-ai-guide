@@ -20,6 +20,7 @@ The skills are normally linked into a DSH skill root, such as `~/.dsh/skills`, s
 - `/fact-check-mgh` checks a factual claim against the real artifact.
 - `/poteto-mode` and `/poteto-help` remain the base pstack entry and help.
 - `/automate-me` can build or refresh `mgh-mode` from the current DSH conversation.
+- `/new-skill-mgh` guides naming, creates a personal skill, registers it in `~/.dsh/skills`, and updates the docs.
 - `/recall`, `/no-prose`, and `/show-me-your-work` are retained because the user uses them.
 
 All workflow skills use `disable-model-invocation: true`; `fact-check-mgh` can be model-invoked. Invoke a workflow skill explicitly with `/name` or by reading its `SKILL.md`. New personal task skills use the `-mgh` suffix; the core personal entries are `mgh-mode` and `mgh-help`.
@@ -34,7 +35,7 @@ All workflow skills use `disable-model-invocation: true`; `fact-check-mgh` can b
 - The standalone xAI voice skills and the other Cursor plugins were removed.
 - Formal verification, `statechart`, `typescript-best-practices`, `setup-pstack`, `make-bot-ui`, and `maintain-verification-skill` were removed.
 - The Windows logging helper is `skills/show-me-your-work/scripts/log.ps1`.
-- The personal skills `mgh-mode`, `mgh-help`, and `fact-check-mgh` were added. New personal task skills use the `-mgh` suffix.
+- The personal skills `mgh-mode`, `mgh-help`, `fact-check-mgh`, and `new-skill-mgh` were added. New personal task skills use the `-mgh` suffix.
 - The legacy Cursor guide under `docs/guide/` was removed. The current docs are this README, [`docs/USAGE.md`](docs/USAGE.md), and the DSH runtime rules.
 
 ## Layout

@@ -64,6 +64,7 @@ The default answer is `/mgh-mode`, which runs most of the others when its steps 
 | Run a large or cross-cutting change, or one to review after stepping away | [`/figure-it-out`](../figure-it-out/SKILL.md) |
 | Keep a decision log during a run, and review it afterward | [`/show-me-your-work`](../show-me-your-work/SKILL.md) |
 | Turn their own working habits into a personal mode skill | [`/automate-me`](../automate-me/SKILL.md) |
+| Create a new personal skill, including naming and registration | [`/new-skill-mgh`](../new-skill-mgh/SKILL.md) |
 | Turn what a finished task taught into skill edits | [`/reflect`](../reflect/SKILL.md) |
 | Stop agents from repeating the same mistakes in this repo | [`/correct`](../correct/SKILL.md) |
 | Audit agent-facing prose, replace enforceable rules with code and checks, and prune the rest | [`/no-prose`](../no-prose/SKILL.md) |
@@ -115,6 +116,7 @@ For a run that drifts, [`references/prompting.md`](references/prompting.md) has 
 ## Make pstack my own
 
 - [`/automate-me`](../automate-me/SKILL.md) drafts a personal `mgh-mode` skill from the user's own history.
+- [`/new-skill-mgh`](../new-skill-mgh/SKILL.md) creates a personal skill end to end: naming, creation, junction, and docs.
 - [`/reflect`](../reflect/SKILL.md) after a session turns its lessons into skill edits the user approves.
 - `/mgh-mode write a skill for <workflow>` runs the authoring playbook. The eval playbook tests a skill change blind.
 - Name new personal skills with the `-mgh` suffix, as in `fact-check-mgh`.
