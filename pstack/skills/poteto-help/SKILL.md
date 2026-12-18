@@ -79,12 +79,6 @@ Close calls:
 - `/figure-it-out` designs one rigorous run. The Autonomous run playbook drives one task to a finish condition.
 - `/correct` starts from recurring agent mistakes and encodes fixes. `/no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails a blinded ablation.
 
-Not in this DSH profile:
-
-- `/deslop`, `control-cli`, and `control-ui` are not installed. The pstack steps that mention them have been removed.
-- `/loop`, `/create-skill`, Bugbot, Automations, Canvas, and Custom Modes are Cursor features. This profile does not use them.
-- `/setup-pstack`, `/statechart`, `/typescript-best-practices`, formal verification, and the make-bot UI skill were removed.
-
 ## Playbooks and principles
 
 Playbooks are step lists inside `/poteto-mode`, not skills, so they have no slash command. Inside `/poteto-mode`, describing the task picks one, and these phrases name one directly:

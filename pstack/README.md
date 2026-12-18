@@ -32,11 +32,11 @@ All skills use `disable-model-invocation: true`; invoke them explicitly with `/n
 - The standalone xAI voice skills and the other Cursor plugins were removed.
 - Formal verification, `statechart`, `typescript-best-practices`, `setup-pstack`, `make-bot-ui`, and `maintain-verification-skill` were removed.
 - The Windows logging helper is `skills/show-me-your-work/scripts/log.ps1`.
+- The legacy Cursor guide under `docs/guide/` was removed. This README and the DSH runtime rules are the current documentation.
 
 ## Layout
 
 - `skills/` — DSH `SKILL.md` bundles and their playbooks, references, and scripts.
-- `docs/guide/` — legacy upstream Cursor guide. The skills do not require it.
 - `skills/poteto-mode/references/dsh-runtime.md` — the DSH runtime mapping.
 - `skills/poteto-mode/references/poteto-agent.md` — the code-delegate role prompt.
 - `skills/no-comments/references/comment-sicko.md` — the comment-review role prompt.
