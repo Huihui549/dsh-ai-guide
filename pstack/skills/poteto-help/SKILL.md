@@ -1,6 +1,6 @@
 ---
 name: poteto-help
-description: Guides users through /poteto-mode, picking the skill, playbook, or principle for a task, and wording a prompt they can send. Type /poteto-help with a question.
+description: Guides users through /poteto-mode, picking the skill or playbook for a task, and wording a prompt they can send. Type /poteto-help with a question.
 disable-model-invocation: true
 ---
 
@@ -68,7 +68,7 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Audit agent-facing prose, replace enforceable rules with code and checks, and prune the rest | [`/no-prose`](../no-prose/SKILL.md) |
 | Find their way around pstack | `/poteto-help` |
 
-If a skill directory next to this one is missing from the table, read its frontmatter and route by its description. The `principle-*` directories are covered under principles below.
+If a skill directory next to this one is missing from the table, read its frontmatter and route by its description.
 
 Close calls:
 
@@ -79,7 +79,7 @@ Close calls:
 - `/figure-it-out` designs one rigorous run. The Autonomous run playbook drives one task to a finish condition.
 - `/correct` starts from recurring agent mistakes and encodes fixes. `/no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails a blinded ablation.
 
-## Playbooks and principles
+## Playbooks
 
 Playbooks are step lists inside `/poteto-mode`, not skills, so they have no slash command. Inside `/poteto-mode`, describing the task picks one, and these phrases name one directly:
 
@@ -94,8 +94,6 @@ Without `/poteto-mode`, a phrase such as "take over this branch" does not start 
 
 pstack has no planning skill. For work that spans phases, use the [Multi-phase plan playbook](../poteto-mode/playbooks/multi-phase-plan.md), which writes the plan and doesn't implement it. For a design question, the Prototype playbook or `/architect` settles it in code first.
 
-Principles are one-rule skills that `/poteto-mode` reads and cites in its replies. The user rarely invokes one. They steer with the names instead, as in "apply prove it works. show me the real output." Typing `/principle-<name>` still loads one on demand.
-
 ## Fix a run that went wrong
 
 | Symptom | Fix |
@@ -105,7 +103,7 @@ Principles are one-rule skills that `/poteto-mode` reads and cites in its replie
 | A skill didn't load on its own | All pstack skills are slash-only. Type `/name`, or have the parent read the SKILL.md. |
 | Parallel agents overwrote each other | Give each agent its own worktree. |
 | An overnight run moved but finished nothing | Give a finish condition that can pass or fail. Use DSH goal/schedule at a fixed interval, not a duration. |
-| The reply claims success from a green build | Ask for the real command, flow, stored value, or profile. That's the prove-it-works principle. |
+| The reply claims success from a green build | Ask for the real command, flow, stored value, or profile. |
 
 For a run that drifts, [`references/prompting.md`](references/prompting.md) has one-line steers.
 

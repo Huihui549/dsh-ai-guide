@@ -1,6 +1,6 @@
 # pstack for DSH
 
-This is a DSH-oriented copy of pstack's skills. It keeps the engineering workflows and principles and removes Cursor-only runtime requirements and multi-model orchestration.
+This is a DSH-oriented copy of pstack's skills. It keeps the engineering workflows and removes Cursor-only runtime requirements and multi-model orchestration.
 
 ## Runtime
 

@@ -7,11 +7,11 @@
 3. Write the throughput checkpoint as four todo items. A dimension that genuinely does not apply (single file, no fan-out) keeps its item with `n/a: <reason>` rather than being dropped:
    - **Blocking first steps.** Gates run before fan-out.
    - **Independent workstreams.** Disjoint files, services, or layers parallelize. Shared writes serialize.
-   - **Shared mutable state.** Default to splitting the target (the **separate-before-serializing-shared-state** principle skill). Serialize only for real invariants.
+   - **Shared mutable state.** Default to splitting the target. Serialize only for real invariants.
    - **Smallest safe decomposition.** If one worker is best, name why.
-4. Delegate code-writing to a fresh `subagent` on the current DeepSeek model with a specific scope: file paths, the named data shape and its organizing structure per **principle-model-the-domain**, and success criteria. When the implementation admits multiple valid shapes (error handling, abstraction layer, test structure), use the **arena** skill instead so the candidates surface the alternatives and the judge guards the pick. A subagent forbidden to spawn satisfies this by owning the diff directly with the same review separation. No "standing by" reply that waits on a nested agent. Surgical edits, re-ground against the source for upstream-derived files. Port shared-primitive improvements to all consumers and verify each. Commit liberally.
+4. Delegate code-writing to a fresh `subagent` on the current DeepSeek model with a specific scope: file paths, the named data shape and its organizing structure, and success criteria. When the implementation admits multiple valid shapes (error handling, abstraction layer, test structure), use the **arena** skill instead so the candidates surface the alternatives and the judge guards the pick. A subagent forbidden to spawn satisfies this by owning the diff directly with the same review separation. No "standing by" reply that waits on a nested agent. Surgical edits, re-ground against the source for upstream-derived files. Port shared-primitive improvements to all consumers and verify each. Commit liberally.
 5. Verify on the matching surface. "Inconclusive" or wrong-surface is not a pass. Flag it.
-6. Commit into small, ordered commits. Keep follow-ups on their own branches. Use the **sequence-verifiable-units** principle skill, building, verifying, and committing each small unit before the next.
+6. Commit into small, ordered commits. Keep follow-ups on their own branches. Build, verify, and commit each small unit before the next.
 7. If the design is contested, use `interrogate` before committing.
 8. Commit the verified work with a concise message.
 

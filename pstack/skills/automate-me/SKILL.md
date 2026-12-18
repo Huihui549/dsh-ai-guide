@@ -38,7 +38,7 @@ Survey recent agent conversations within the workspace for recurring patterns. I
 - Response preferences (length, tone, format, "dumb it down" corrections)
 - Delegation habits (subagents, parallelism, how work is split)
 - Verification posture (what "done" means, tests vs. live repro, reviewers)
-- Code and prose discipline (style, principles cited, lint/format tools)
+- Code and prose discipline (style, rules cited, lint/format tools)
 - Process conventions (branches, commits, worktrees, review/merge tooling)
 - Meta preferences (fixing skills mid-task, proposing new ones)
 
@@ -60,7 +60,7 @@ Group the combined signals into sections. Common ones (use only what applies):
 - **Autonomy**: how much to do without asking, MCP tool use.
 - **Understand first**: which skills to reach for when scoping or investigating a change.
 - **Subagents**: default, parallelism, model-to-task, specialized workflows.
-- **Prose and code discipline**: principles, lint tools, style guides.
+- **Prose and code discipline**: rules, lint tools, style guides.
 - **Review and verify**: repro posture, verification skills, live testing.
 - **Process**: git branches, commits, reviews, merge tooling.
 - **Skills**: skill-authoring habits, fix-the-skill-first, proposing new skills.
@@ -76,7 +76,7 @@ Write the skill directly; DSH does not have a `create-skill` built-in. Placement
 - Description: trigger on `mgh`, `/mgh-mode`, and "work in my style"; avoid generic keywords like "write code" or "review a branch".
 - Frontmatter: one YAML scalar description. Use `description: >-` with indented lines when punctuation or wrapping requires it.
 - `disable-model-invocation: true` by default. Opt out only if the user explicitly wants their mode to apply on every turn.
-- Base the content on the user's observed conventions, not on `poteto-mode`. If a pstack principle is useful, reference it by path; do not copy its text.
+- Base the content on the user's observed conventions, not on `poteto-mode`. If a pstack rule or skill is useful, reference it by path; do not copy its text.
 - Keep the output short. A mode skill is a router, not a manual.
 
 ### 5. Iterate on prose
@@ -93,7 +93,7 @@ Write the skill file after the user approves. Commit it in a focused git commit 
 
 - **Don't overfit to one conversation.** A preference stated once and contradicted another time is noise. Require multiple instances before codifying it.
 - **Don't be clever.** Restating other skills' contents, inventing metaphors, or writing "poetic" prose for an agent reader is cost without benefit. Keep it operational.
-- **Reference, don't inline.** Other skills the user relies on should appear as path references, not pasted excerpts. Same for any principle docs they maintain elsewhere.
+- **Reference, don't inline.** Other skills the user relies on should appear as path references, not pasted excerpts. Same for any rule docs they maintain elsewhere.
 - **Keep sections minimal.** Only add a section if the user has a specific, non-default rule there. "Communicate clearly" is not a section. "Short paragraphs. Tables when comparing options. Bullets only when items are genuinely parallel." is.
 - **Name conventions generic.** Use "the user" or "the human" in imperatives, not the author's first name.
 - **Don't force symmetry.** If a user has no process rules worth writing down, skip the Process section entirely.
