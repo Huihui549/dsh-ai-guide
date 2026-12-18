@@ -95,6 +95,10 @@ Without `/mgh-mode`, a phrase such as "take over this branch" does not start a s
 
 pstack has no planning skill. For work that spans phases, use the [Multi-phase plan playbook](../poteto-mode/playbooks/multi-phase-plan.md), which writes the plan and doesn't implement it. For a design question, the Prototype playbook or `/architect` settles it in code first.
 
+## Principles
+
+One-rule judgment skills are named `principle-*`. They are not playbooks. Invoke one with `/principle-<name>`; the full list is in [USAGE.md](../../docs/USAGE.md).
+
 ## Fix a run that went wrong
 
 | Symptom | Fix |
