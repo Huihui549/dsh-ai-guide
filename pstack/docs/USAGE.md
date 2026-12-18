@@ -67,7 +67,7 @@ skill 是行为指令，不是独立功能。空调用只会得到泛泛回答�
 
 ## 原则 skill
 
-`principle-*` 是单条判断规则，不是 playbook。手动用 `/principle-<name>` 调用。
+`principle-*` 是单条判断规则，不是 playbook。`/poteto-mode` 的 `Principles` 索引会引用它们；通常不用单独调用，需要时用 `/principle-<name>`。
 
 | skill | 调用前先给什么信息 | 示例 |
 |---|---|---|

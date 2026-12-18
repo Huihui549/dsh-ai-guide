@@ -97,7 +97,7 @@ pstack has no planning skill. For work that spans phases, use the [Multi-phase p
 
 ## Principles
 
-One-rule judgment skills are named `principle-*`. They are not playbooks. Invoke one with `/principle-<name>`; the full list is in [USAGE.md](../../docs/USAGE.md).
+One-rule judgment skills are named `principle-*`. They are not playbooks. `/poteto-mode` indexes them in its `Principles` section. Invoke one directly with `/principle-<name>` when needed; the full list is in [USAGE.md](../../docs/USAGE.md).
 
 ## Fix a run that went wrong
 

@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 DSH runtime: read [DSH runtime rules](../poteto-mode/references/dsh-runtime.md) before anything else. Every subagent uses the current DSH DeepSeek model; there is no multi-model routing.
 
-The shared pstack workflow lives in [`poteto-mode`](../poteto-mode/SKILL.md). Its playbooks live at `../poteto-mode/playbooks/<title>.md`. Use them; this file is mgh's override layer.
+The shared pstack workflow lives in [`poteto-mode`](../poteto-mode/SKILL.md). Its playbooks live at `../poteto-mode/playbooks/<title>.md`, and its Principles section indexes the `principle-*` skills. Use them; this file is mgh's override layer.
 
 Bundled skills live at `../<name>/SKILL.md` from this file. Put this file's absolute path in every subagent prompt when a role needs the mgh overrides.
 
