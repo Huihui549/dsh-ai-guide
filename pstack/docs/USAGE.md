@@ -6,8 +6,8 @@ skill 是行为指令，不是独立功能。空调用只会得到泛泛回答�
 
 ## 调用方式
 
-- 工作流 skill 都设置了 `disable-model-invocation: true`，需要手动用 `/skill` 调用。
-- `fact-check-mgh` 可以被模型调用，也可以手动 `/fact-check-mgh`。
+- 工作流 skill 默认设置了 `disable-model-invocation: true`，需要手动用 `/skill` 调用。
+- `fact-check-mgh`、`in-your-own-words` 可以被模型调用，也可以手动 `/name`。
 - 新个人 skill 用 `<name>-mgh` 命名；个人核心入口是 `mgh-mode` 和 `mgh-help`。
 - 每个 skill 的具体输入要求见下表。
 

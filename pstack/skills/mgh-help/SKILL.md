@@ -109,7 +109,7 @@ One-rule judgment skills are named `principle-*`. They are not playbooks. `/pote
 |---|---|
 | The mode stopped applying after a few turns | DSH applies `/mgh-mode` to one message. Start each new task with it. |
 | A question got treated as the next step of the last task | Say "new task", or say the turn doesn't need the mode. |
-| A skill didn't load on its own | Workflow skills are slash-only. Type `/name`, or have the parent read the SKILL.md. `fact-check-mgh` can be model-invoked. |
+| A skill didn't load on its own | Workflow skills are slash-only unless marked model-invocable. Type `/name`, or have the parent read the SKILL.md. `fact-check-mgh` and `in-your-own-words` can be model-invoked. |
 | Parallel agents overwrote each other | Give each agent its own worktree. |
 | An overnight run moved but finished nothing | Give a finish condition that can pass or fail. Use DSH goal/schedule at a fixed interval, not a duration. |
 | The reply claims success from a green build | Ask for the real command, flow, stored value, or profile. |

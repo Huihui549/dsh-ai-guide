@@ -26,7 +26,7 @@ The skills are normally linked into a DSH skill root, such as `~/.dsh/skills`, s
 - `/new-skill-mgh` guides naming, creates a personal skill, registers it in `~/.dsh/skills`, and updates the docs.
 - `/recall`, `/no-prose`, and `/show-me-your-work` are retained because the user uses them.
 
-All workflow skills use `disable-model-invocation: true`; `fact-check-mgh` can be model-invoked. Invoke a workflow skill explicitly with `/name` or by reading its `SKILL.md`. New personal task skills use the `-mgh` suffix; the core personal entries are `mgh-mode` and `mgh-help`.
+Most workflow skills use `disable-model-invocation: true`; `fact-check-mgh` and `in-your-own-words` can be model-invoked. Invoke a workflow skill explicitly with `/name` or by reading its `SKILL.md`. New personal task skills use the `-mgh` suffix; the core personal entries are `mgh-mode` and `mgh-help`.
 
 ## What changed from upstream pstack
 
