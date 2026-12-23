@@ -32,6 +32,7 @@ Write `.dsh/skills/verify-<app>/SKILL.md` with YAML frontmatter (`name: verify-<
 - **Evidence:** what to capture for a proof and where it goes. State the proof standards: exercise the real user path, not internal setters or test-only endpoints; capture the action and the resulting state, not just the final screen; verify side effects (files written, rows inserted, messages sent) alongside what's visible; mocks only where a production boundary already isolates the external system.
 - **Cleanup:** how to tear down instances the run created. Never kill by process name; kill what you started. Cleanup removes instances and scratch state, never the evidence: proof artifacts survive the teardown, in a location the skill names. On the board, stop only the service/process you started.
 - **Helpers:** any script the skill ships is executable and its invocation is shown in the skill body. On Windows use PowerShell scripts; on the Linux board use POSIX shell only if the board has it. A helper the reader has to reverse-engineer is not a helper.
+- **Optimization rules:** append the short block from [references/verification-optimization.md](references/verification-optimization.md) as a `Verification rules (vN)` section, including its version. Keep project-specific commands and facts in the other sections.
 
 ## 3. Seed the feature map
 
@@ -41,6 +42,14 @@ Create `.dsh/skills/verify-<app>/features/README.md` plus one file per user-faci
 
 Run its own instructions end to end once: launch, doctor, drive ONE mapped feature (one is enough; the map exists so later runs can cover the rest), capture evidence, clean up. After cleanup, confirm the evidence still exists at the named location — a cleanup that eats the proof fails this step. Fix what fails, and run the generated cleanup after every failed iteration too, so broken attempts don't strand processes and ports. A generated skill that was never executed is a draft, not a deliverable. If you proved it in a stand-in for the real target (a container in place of a fresh VM, a local stack in place of a remote board), list every setup step the stand-in did that the target will not. Those steps stay unverified until a run on the real target covers them.
 
-## 5. Offer the maintenance loop
+## 5. Keep the entry point and maintenance loop
 
-When the feature map drifts, re-run this skill to refresh it. Point the user at the generated `verify-<app>` skill for proof and at this skill for re-generation. Do not require a separate maintenance skill.
+Ensure the project `AGENTS.md` contains this marked block (create the file if absent; change only this block):
+
+```md
+<!-- verify-skill -->
+- 验证前加载 `.dsh/skills/verify-<app>/SKILL.md`
+<!-- /verify-skill -->
+```
+
+When the feature map or the optimization rules drift, re-run this skill to refresh them. Update only the generated optimization-rules block (including its version) and this pointer; preserve project-specific sections. Point the user at the generated `verify-<app>` skill for proof and at this skill for re-generation. Do not require a separate maintenance skill.
